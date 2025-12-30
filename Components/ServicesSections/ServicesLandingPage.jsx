@@ -2,7 +2,7 @@
 import React from 'react';
 import { 
   DollarSign, BarChart3, FileText, AlertCircle, 
-  ShieldCheck, ClipboardCheck, UserCheck, MessageSquare,
+  ShieldCheck, ClipboardCheck, MessageSquare,
   CheckCircle2, PhoneCall, PieChart
 } from 'lucide-react';
 import { motion } from 'framer-motion';
@@ -38,7 +38,7 @@ const ServicesLandingPage = () => {
         className="bg-[#3a5a85] py-24 px-6 text-center text-white"
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.3 }}
+        viewport={{ once: true, amount: 0.1 }}
         variants={containerVariants}
       >
         <motion.div variants={fadeInUp}>
@@ -64,7 +64,7 @@ const ServicesLandingPage = () => {
         className="bg-[#fcd5ce] py-20 px-6"
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.3 }}
+        viewport={{ once: true, amount: 0.1 }}
         variants={containerVariants}
       >
         <div className="max-w-7xl mx-auto">
@@ -80,12 +80,12 @@ const ServicesLandingPage = () => {
             </p>
           </motion.div>
 
-          <motion.div variants={containerVariants} className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <motion.div variants={containerVariants} className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
             {services.map((service, idx) => (
               <motion.div 
                 key={idx} 
                 variants={fadeInUp}
-                className="bg-white rounded-[40px] p-8 md:p-10 shadow-sm transition-all hover:shadow-md"
+                className="bg-white rounded-[40px] p-6 md:p-10 shadow-sm hover:shadow-md transition-all"
               >
                 <div className="flex flex-col md:flex-row md:items-center gap-4 mb-6">
                   <div className="bg-[#4a72a6] p-4 rounded-2xl text-white w-fit">
@@ -112,7 +112,7 @@ const ServicesLandingPage = () => {
         className="bg-[#3a5a85] py-24 px-6 text-white"
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.3 }}
+        viewport={{ once: true, amount: 0.1 }}
         variants={containerVariants}
       >
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -138,7 +138,7 @@ const ServicesLandingPage = () => {
           </motion.div>
 
           <motion.div variants={fadeInUp} className="bg-white/10 backdrop-blur-md border border-white/20 p-10 md:p-14 rounded-[40px]">
-            <h3 className="text-2xl md:text-2xl font-light mb-8">Why Choose CortexaMed Services?</h3>
+            <h3 className="text-2xl font-light mb-8">Why Choose CortexaMed Services?</h3>
             <ul className="space-y-6">
               {[
                 "Transparent, performance-based pricing",
